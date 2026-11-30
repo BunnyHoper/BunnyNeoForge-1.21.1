@@ -130,7 +130,6 @@ key_key.clientsort.op.stackFill:key.keyboard.unknown
 key_key.clientsort.op.matchTransfer:key.keyboard.unknown
 key_key.clientsort.op.transfer:key.keyboard.unknown
 key_supplementaries.keybind.quiver:key.keyboard.unknown
-key_key.corpse.death_history:key.keyboard.period
 key_iris.keybind.reload:key.keyboard.r
 key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.o
@@ -143,9 +142,9 @@ key_key.cinematic.look:key.keyboard.left.alt
 key_keybinds.bettercombat.feint:key.keyboard.unknown
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_legendarytooltips.key.scrollTooltips:key.keyboard.unknown
-key_key.diorama.open_map:key.keyboard.u
+key_key.diorama.open_map:key.keyboard.m
 key_key.diorama.new_waypoint:key.keyboard.unknown
-key_key.diorama.waypoints:key.keyboard.m
+key_key.diorama.waypoints:key.keyboard.u
 key_key.diorama.zoom_in:key.keyboard.equal
 key_key.diorama.zoom_out:key.keyboard.minus
 key_key.diorama.settings:key.keyboard.unknown

@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "64",
+  "version": "65",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -52,12 +52,6 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/better-compatability-checker-neoforge-21.1.8.jar",
       "sha1": "186ba3fbacacb0ce93b9c5a5ddca28799c1577cb",
       "size": 25085
-    },
-    {
-      "path": "mods/better_nether_portals-1.21.1-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/better_nether_portals-1.21.1-1.0.0.jar",
-      "sha1": "ecab64349ff9b7f2c1e565702b2e7d70a4d199dc",
-      "size": 244239
     },
     {
       "path": "mods/betterbastions-1.0.0+neoforge-1.21.1.jar",
@@ -154,12 +148,6 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/ContinuityNeoForge-3.0.12%2B1.21.1.jar",
       "sha1": "ff259fb9872de53f5965ea37cb0323bb7dc2dffe",
       "size": 1026259
-    },
-    {
-      "path": "mods/corpse-neoforge-1.21.1-1.1.22.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/corpse-neoforge-1.21.1-1.1.22.jar",
-      "sha1": "0d73e082e4d5c0f185aa8030bcefb68c259d1107",
-      "size": 256780
     },
     {
       "path": "mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
