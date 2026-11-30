@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "63",
+  "version": "64",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -442,12 +442,6 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/neoculus-mc1.21.1-1.8.7.jar",
       "sha1": "561550dd5a4ca05bb31b90e50bc7194c263065ff",
       "size": 2799219
-    },
-    {
-      "path": "mods/newchat-neoforge-1.21.1-0.2.6.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/newchat-neoforge-1.21.1-0.2.6.jar",
-      "sha1": "0359aedcd3547c017bbee65175badfc9e386de86",
-      "size": 1868103
     },
     {
       "path": "mods/notenoughcrashes-neoforge-4.4.9+1.21.1.jar",
