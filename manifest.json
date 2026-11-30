@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "62",
+  "version": "63",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -92,8 +92,8 @@
     {
       "path": "mods/bunnyactualizador-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/bunnyactualizador-1.0.0.jar",
-      "sha1": "5ba424bf0058ddb9ae04599d319732791ec9b9d9",
-      "size": 10447
+      "sha1": "171e000af1042a4476b82ca6f0b761edda67146a",
+      "size": 10449
     },
     {
       "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
