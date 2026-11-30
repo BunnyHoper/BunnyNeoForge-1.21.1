@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "61",
+  "version": "62",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -252,12 +252,6 @@
       "size": 21617
     },
     {
-      "path": "mods/fancymenu.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/fancymenu.jar",
-      "sha1": "b03946fa6cf74b3245a16c5b90f4358e3333059f",
-      "size": 37849270
-    },
-    {
       "path": "mods/FastSuite-1.21.1-6.0.7.jar",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/FastSuite-1.21.1-6.0.7.jar",
       "sha1": "664e62684311f727f1fac18f0de28e5317874b7e",
@@ -342,12 +336,6 @@
       "size": 54627
     },
     {
-      "path": "mods/konkrete.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/konkrete.jar",
-      "sha1": "97771eb287d5ac7fe667d1df9493d5e54c8ca1fa",
-      "size": 618842
-    },
-    {
       "path": "mods/kotlinforforge-5.12.0-all.jar",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/kotlinforforge-5.12.0-all.jar",
       "sha1": "a2032c921e93a0ccb0db5d742167e3139c2de01b",
@@ -394,12 +382,6 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
       "sha1": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58",
       "size": 1075929
-    },
-    {
-      "path": "mods/melody.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/melody.jar",
-      "sha1": "e83052a92c4ca0016bcfe7f0207273983dc84698",
-      "size": 36096
     },
     {
       "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
