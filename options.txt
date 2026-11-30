@@ -12,7 +12,7 @@ darknessEffectScale:1.0
 glintSpeed:0.5
 glintStrength:0.75
 prioritizeChunkUpdates:0
-fullscreen:false
+fullscreen:true
 gamma:1.0
 graphicsMode:1
 guiScale:3
@@ -59,8 +59,8 @@ backgroundForChatOnly:true
 hideServerAddress:false
 advancedItemTooltips:true
 pauseOnLostFocus:true
-overrideWidth:1360
-overrideHeight:760
+overrideWidth:1920
+overrideHeight:1080
 chatHeightFocused:1.0
 chatDelay:0.0
 chatHeightUnfocused:0.4375

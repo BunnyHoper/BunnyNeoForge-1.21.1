@@ -45,9 +45,9 @@ Solo los mods necesarios y los de rendimiento, sin paquetes de texturas; 6 chunk
 
   - `DiscordPresence-1.6.1-1.21.1-neoforge.jar`
   - `F1CinematicModes-NeoForge-1.21.1-1.1.6.jar`
-  - `InventoryParticles-3.2.0+1.21.1+neoforge.jar`
+  - `InventoryParticles-4.0.0+1.21.1+neoforge.jar`
   - `LegendaryTooltips-1.21.1-neoforge-1.5.5.jar`
-  - `MossyLib-1.6.0+1.21.1+neoforge.jar`
+  - `MossyLib-2.0.0+1.21.1+neoforge.jar`
   - `Prism-1.21.1-neoforge-1.0.11.jar`
   - `Resourcify (1.21.1-neoforge)-1.8.7.jar`
   - `SubtleEffects-neoforge-1.21.1-1.15.3.jar`
