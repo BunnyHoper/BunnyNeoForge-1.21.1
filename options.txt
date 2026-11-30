@@ -48,9 +48,8 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","moonlight:merged_pack","generated/fragmentum_layer","mod_resources","file/Stoneborn-Mochilas.zip","black_icons","file/Prime\u0027s HD Textures [FREE].zip","file/Stoneborn-1.20.2-1.21.11-V3.3.1.zip","file/Visual Effects+.zip","file/§6§lVanilla Experience+§0.zip","file/Enchantment Outlines.zip","mod/continuity:resourcepacks/default","mod/continuity:resourcepacks/glass_pane_culling_fix","file/§9Bray\u0027s Zombie Overhaul FA v1.4.zip","file/creepers-refreshed-fa-v1.0.zip","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/FA-Emissive-v1.7.zip","file/Fresh Textures v2.0.1.1.zip","file/FA-Objects-v2.1.3.zip","file/FA+Player-v1.1.zip","file/Icons v.1.14.zip","file/Icons - Tooltips v.1.3.zip","file/BunnyGlifos-pack.zip","file/Castellano - mods.zip"]
+resourcePacks:["vanilla","moonlight:merged_pack","generated/fragmentum_layer","mod_resources","file/Stoneborn-Mochilas.zip","black_icons","file/Prime's HD Textures [FREE].zip","file/Stoneborn-1.20.2-1.21.11-V3.3.1.zip","file/Visual Effects+.zip","file/§6§lVanilla Experience+§0.zip","file/Enchantment Outlines.zip","mod/continuity:resourcepacks/default","mod/continuity:resourcepacks/glass_pane_culling_fix","file/§9Bray's Zombie Overhaul FA v1.4.zip","file/creepers-refreshed-fa-v1.0.zip","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/FA-Emissive-v1.7.zip","file/Fresh Textures v2.0.1.1.zip","file/FA-Objects-v2.1.3.zip","file/FA+Player-v1.1.zip","file/Icons v.1.14.zip","file/Icons - Tooltips v.1.3.zip","file/BunnyGlifos-pack.zip","file/Castellano - mods.zip","file/LaMadriguera-Logo.zip"]
 incompatibleResourcePacks:[]
-lastServer:
 lang:es_es
 chatVisibility:0
 chatOpacity:1.0
@@ -60,8 +59,8 @@ backgroundForChatOnly:true
 hideServerAddress:false
 advancedItemTooltips:true
 pauseOnLostFocus:true
-overrideWidth:0
-overrideHeight:0
+overrideWidth:1360
+overrideHeight:760
 chatHeightFocused:1.0
 chatDelay:0.0
 chatHeightUnfocused:0.4375
@@ -144,9 +143,9 @@ key_key.cinematic.look:key.keyboard.left.alt
 key_keybinds.bettercombat.feint:key.keyboard.unknown
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_legendarytooltips.key.scrollTooltips:key.keyboard.unknown
-key_key.diorama.open_map:key.keyboard.m
+key_key.diorama.open_map:key.keyboard.u
 key_key.diorama.new_waypoint:key.keyboard.unknown
-key_key.diorama.waypoints:key.keyboard.u
+key_key.diorama.waypoints:key.keyboard.m
 key_key.diorama.zoom_in:key.keyboard.equal
 key_key.diorama.zoom_out:key.keyboard.minus
 key_key.diorama.settings:key.keyboard.unknown
@@ -175,3 +174,22 @@ modelPart_right_sleeve:true
 modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
+key_key.shouldersurfing.toggle_third_person_back:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_left:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_right:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_in:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_out:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_up:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_down:key.keyboard.unknown
+key_key.shouldersurfing.swap_shoulder:key.keyboard.unknown
+key_key.shouldersurfing.toggle_first_person:key.keyboard.f5
+key_key.shouldersurfing.toggle_third_person_front:key.keyboard.unknown
+key_key.shouldersurfing.free_look:key.keyboard.unknown
+key_key.shouldersurfing.toggle_camera_coupling:key.keyboard.unknown
+key_key.shouldersurfing.toggle_x_offset_presets:key.keyboard.unknown
+key_key.shouldersurfing.toggle_y_offset_presets:key.keyboard.unknown
+key_key.shouldersurfing.toggle_z_offset_presets:key.keyboard.unknown
+key_key.shouldersurfing.enter_first_person:key.keyboard.unknown
+key_key.shouldersurfing.enter_third_person_front:key.keyboard.unknown
+key_key.shouldersurfing.enter_third_person_back:key.keyboard.unknown
+key_key.shouldersurfing.enter_shoulder_surfing:key.keyboard.unknown

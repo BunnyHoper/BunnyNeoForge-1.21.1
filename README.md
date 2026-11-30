@@ -15,7 +15,7 @@ El instalador pregunta el nick, la RAM, los núcleos y los hilos de tu PC (los r
 
 | | 1 Súper Patata | 2 Patata | 3 Alto | 4 Épico |
 |---|---|---|---|---|
-| Mods | 80 de 112 | 100 | 106 | 112 |
+| Mods | 84 de 116 | 104 | 110 | 116 |
 | Paquetes de texturas | no | sí | sí | sí |
 | RAM para el juego | 6 GB | 7 GB | 8 GB | 8 GB |
 | Hilos de Sodium | hilos ÷ 4 (1–2) | hilos ÷ 3 (1–3) | hilos ÷ 3 (2–5) | hilos ÷ 2 (2–8) |
@@ -50,22 +50,22 @@ Solo los mods necesarios y los de rendimiento, sin paquetes de texturas; 6 chunk
   - `MossyLib-1.6.0+1.21.1+neoforge.jar`
   - `Prism-1.21.1-neoforge-1.0.11.jar`
   - `Resourcify (1.21.1-neoforge)-1.8.7.jar`
-  - `SubtleEffects-neoforge-1.21.1-1.15.1.jar`
+  - `SubtleEffects-neoforge-1.21.1-1.15.3.jar`
   - `block-dithering-1.0.7-1.21.1-neoforge.jar`
   - `diorama-0.7.0-neoforge-1.21.1.jar`
-  - `emf_compat_better_combat_neoforge_1.21.1_2.1.1.jar`
-  - `emf_compat_core_neoforge_1.21.1_2.3.2.jar`
-  - `emf_compat_gliders_1.21.1_2.0.0.jar`
-  - `entity_model_features-3.3.12-1.21-neoforge.jar`
-  - `entity_texture_features-7.2.7-1.21-neoforge.jar`
+  - `emf_compat_better_combat_neoforge_1.21.1_2.1.2.jar`
+  - `emf_compat_core_neoforge_1.21.1_2.4.0.jar`
+  - `emf_compat_gliders_neoforge_1.21.1_2.0.1.jar`
+  - `entity_model_features-3.3.15-1.21-neoforge.jar`
+  - `entity_texture_features-7.2.8-1.21-neoforge.jar`
   - `fzzy_config-0.7.7+fix1+1.21+neoforge.jar`
   - `kotlinforforge-5.12.0-all.jar`
   - `loot_journal-neoforge-1.21.1-6.2.2.jar`
   - `mru-1.0.41+1.21.1-neoforge.jar`
   - `neoculus-mc1.21.1-1.8.7.jar`
   - `optifinecapes-1.0.1.jar`
-  - `packed_packs-neoforge-2.3.1+1.21.1.jar`
-  - `polytone-1.21-5.3.4-neoforge.jar`
+  - `packed_packs-neoforge-2.4.0+1.21.1.jar`
+  - `polytone-1.21-5.3.8-neoforge.jar`
   - `skinlayers3d-neoforge-1.11.4-mc1.21.1.jar`
   - `sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar`
   - `sounds-2.4.22+lts+1.21.1-neoforge.jar`
@@ -84,14 +84,14 @@ Los mods básicos con todos los paquetes de texturas; 6 chunks y gráficos rápi
 - `config/`: `sodium-options.json`.
 - Mods que **no** instala (estéticos u opcionales, solo de cliente):
 
-  - `SubtleEffects-neoforge-1.21.1-1.15.1.jar`
+  - `SubtleEffects-neoforge-1.21.1-1.15.3.jar`
   - `block-dithering-1.0.7-1.21.1-neoforge.jar`
   - `diorama-0.7.0-neoforge-1.21.1.jar`
-  - `emf_compat_better_combat_neoforge_1.21.1_2.1.1.jar`
-  - `emf_compat_core_neoforge_1.21.1_2.3.2.jar`
-  - `emf_compat_gliders_1.21.1_2.0.0.jar`
-  - `entity_model_features-3.3.12-1.21-neoforge.jar`
-  - `entity_texture_features-7.2.7-1.21-neoforge.jar`
+  - `emf_compat_better_combat_neoforge_1.21.1_2.1.2.jar`
+  - `emf_compat_core_neoforge_1.21.1_2.4.0.jar`
+  - `emf_compat_gliders_neoforge_1.21.1_2.0.1.jar`
+  - `entity_model_features-3.3.15-1.21-neoforge.jar`
+  - `entity_texture_features-7.2.8-1.21-neoforge.jar`
   - `neoculus-mc1.21.1-1.8.7.jar`
   - `sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar`
   - `touch_n_motion_neoforge_1.21.1_1.0.4.jar`
@@ -105,11 +105,11 @@ Todos los mods (menos los de modelos de entidades) y texturas, con los gráficos
 - `config/`: `sodium-options.json`, `sodiumdynamiclights-client.toml`, `subtle_effects/general.toml`, `subtle_effects/environment.toml`, `subtle_effects/blocks.toml`, `visuality/config.toml`, `skinlayers.json`.
 - Mods que **no** instala (estéticos u opcionales, solo de cliente):
 
-  - `emf_compat_better_combat_neoforge_1.21.1_2.1.1.jar`
-  - `emf_compat_core_neoforge_1.21.1_2.3.2.jar`
-  - `emf_compat_gliders_1.21.1_2.0.0.jar`
-  - `entity_model_features-3.3.12-1.21-neoforge.jar`
-  - `entity_texture_features-7.2.7-1.21-neoforge.jar`
+  - `emf_compat_better_combat_neoforge_1.21.1_2.1.2.jar`
+  - `emf_compat_core_neoforge_1.21.1_2.4.0.jar`
+  - `emf_compat_gliders_neoforge_1.21.1_2.0.1.jar`
+  - `entity_model_features-3.3.15-1.21-neoforge.jar`
+  - `entity_texture_features-7.2.8-1.21-neoforge.jar`
   - `touch_n_motion_neoforge_1.21.1_1.0.4.jar`
 
 ## Carpeta `4` · Épico
