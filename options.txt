@@ -59,8 +59,6 @@ backgroundForChatOnly:true
 hideServerAddress:false
 advancedItemTooltips:true
 pauseOnLostFocus:true
-overrideWidth:1920
-overrideHeight:1080
 chatHeightFocused:1.0
 chatDelay:0.0
 chatHeightUnfocused:0.4375
