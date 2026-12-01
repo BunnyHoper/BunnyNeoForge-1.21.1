@@ -21,6 +21,7 @@
     "prioritizeChunkUpdates": "0",
     "gamma": "1.0",
     "graphicsMode": "1",
+    "guiScale": "3",
     "maxFps": "170",
     "mipmapLevels": "3",
     "particles": "1",

@@ -57,6 +57,7 @@
     "prioritizeChunkUpdates": "0",
     "menuBackgroundBlurriness": "0",
     "bobView": "false",
+    "guiScale": "3",
     "resourcePacks": "[\"vanilla\",\"moonlight:merged_pack\",\"generated/fragmentum_layer\",\"mod_resources\",\"black_icons\",\"file/BunnyGlifos-pack.zip\",\"file/Castellano - mods.zip\"]",
     "incompatibleResourcePacks": "[]"
   },
