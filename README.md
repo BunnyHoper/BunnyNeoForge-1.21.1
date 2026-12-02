@@ -61,7 +61,7 @@ Solo los mods necesarios y los de rendimiento, sin paquetes de texturas; 6 chunk
   - `fzzy_config-0.7.7+fix1+1.21+neoforge.jar`
   - `kotlinforforge-5.12.0-all.jar`
   - `lambdynamiclights-4.8.11+1.21.1.jar`
-  - `loot_journal-7.0.0-1.21.1-neoforge.jar`
+  - `loot_journal-neoforge-1.21.1-6.2.2.jar`
   - `mru-1.0.41+1.21.1-neoforge.jar`
   - `neoculus-mc1.21.1-1.8.7.jar`
   - `optifinecapes-1.0.1.jar`

@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "69",
+  "version": "70",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -252,10 +252,10 @@
       "size": 121559
     },
     {
-      "path": "mods/fragmentum-5.5.0+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/fragmentum-5.5.0%2B1.21.1-neoforge.jar",
-      "sha1": "c3d3cca9723de591ddfba64a5b17f8ad960f86b5",
-      "size": 8063221
+      "path": "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/fragmentum-5.4.0%2B1.21.1-neoforge.jar",
+      "sha1": "711f46b591cbee203e68cf023277dae9060725f8",
+      "size": 7815344
     },
     {
       "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
@@ -366,10 +366,10 @@
       "size": 979783
     },
     {
-      "path": "mods/loot_journal-7.0.0-1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/loot_journal-7.0.0-1.21.1-neoforge.jar",
-      "sha1": "27896494f1dd805e35573992642b9ed1ce04d0f3",
-      "size": 578899
+      "path": "mods/loot_journal-neoforge-1.21.1-6.2.2.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/loot_journal-neoforge-1.21.1-6.2.2.jar",
+      "sha1": "9f6030dd1f081bc71f24e5c50ff83d58ce8e4cc4",
+      "size": 304549
     },
     {
       "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
