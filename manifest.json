@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "74",
+  "version": "75",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -520,12 +520,6 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/RoughlyEnoughItems-16.0.799-neoforge.jar",
       "sha1": "58e3de0cd7d559a6caf924c25992382677bc03f9",
       "size": 2384445
-    },
-    {
-      "path": "mods/rrls-5.0.11+mc1.21.1-forge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/rrls-5.0.11%2Bmc1.21.1-forge.jar",
-      "sha1": "acc4b6deca5c9cc87c33f114daf5d8f75081ed85",
-      "size": 180458
     },
     {
       "path": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
