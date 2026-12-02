@@ -15,7 +15,7 @@ El instalador pregunta el nick, la RAM, los núcleos y los hilos de tu PC (los r
 
 | | 1 Súper Patata | 2 Patata | 3 Alto | 4 Épico |
 |---|---|---|---|---|
-| Mods | 82 de 115 | 103 | 109 | 115 |
+| Mods | 83 de 115 | 103 | 109 | 115 |
 | Paquetes de texturas | no | sí | sí | sí |
 | RAM para el juego | 6 GB | 7 GB | 8 GB | 8 GB |
 | Hilos de Sodium | hilos ÷ 4 (1–2) | hilos ÷ 3 (1–3) | hilos ÷ 3 (2–5) | hilos ÷ 2 (2–8) |
@@ -61,7 +61,6 @@ Solo los mods necesarios y los de rendimiento, sin paquetes de texturas; 6 chunk
   - `fzzy_config-0.7.7+fix1+1.21+neoforge.jar`
   - `kotlinforforge-5.12.0-all.jar`
   - `lambdynamiclights-4.8.11+1.21.1.jar`
-  - `loot_journal-neoforge-1.21.1-6.2.2.jar`
   - `mru-1.0.41+1.21.1-neoforge.jar`
   - `neoculus-mc1.21.1-1.8.7.jar`
   - `optifinecapes-1.0.1.jar`
