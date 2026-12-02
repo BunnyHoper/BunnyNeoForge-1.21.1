@@ -54,10 +54,10 @@
       "size": 757
     },
     {
-      "path": "config/sodiumdynamiclights-client.toml",
-      "url": "config/sodiumdynamiclights-client.toml",
-      "sha1": "b9fa2f860583c210f1295131fa19e77e11de8876",
-      "size": 637
+      "path": "config/lambdynlights.toml",
+      "url": "config/lambdynlights.toml",
+      "sha1": "ba079612c428d74da9b38aff81048875ee4eba6f",
+      "size": 1448
     },
     {
       "path": "config/subtle_effects/general.toml",

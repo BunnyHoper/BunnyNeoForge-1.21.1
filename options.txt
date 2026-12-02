@@ -134,6 +134,7 @@ key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
 key_key.backpacked.open_backpack:key.keyboard.b
+key_key.travelers_lantern.toggle:key.keyboard.comma
 key_key.backpacked.open_management:key.keyboard.v
 key_key.cinematic.sit:key.keyboard.h
 key_key.cinematic.look:key.keyboard.left.alt
@@ -171,10 +172,6 @@ modelPart_right_sleeve:true
 modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
-key_key.beltborne_lanterns.open_config:key.keyboard.unknown
-key_key.beltborne_lanterns.open_debug:key.keyboard.unknown
-key_key.beltborne_lanterns.toggle_debug:key.keyboard.unknown
-key_key.beltborne_lanterns.toggle_lantern:key.keyboard.n
 key_key.newchat.quick_share:key.keyboard.unknown
 key_key.shouldersurfing.toggle_third_person_back:key.keyboard.unknown
 key_key.shouldersurfing.adjust_camera_left:key.keyboard.unknown

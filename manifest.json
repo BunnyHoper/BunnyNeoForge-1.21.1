@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "67",
+  "version": "68",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -40,12 +40,6 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/bclib-21.0.31.jar",
       "sha1": "43ad37f773bb20f94a83bccbd7fd47935401ddc6",
       "size": 2170497
-    },
-    {
-      "path": "mods/beltborne_lanterns-1.2.7-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/beltborne_lanterns-1.2.7-neoforge-1.21.1.jar",
-      "sha1": "7a8521c556b920107283886312fff2cb8f275777",
-      "size": 145764
     },
     {
       "path": "mods/better-compatability-checker-neoforge-21.1.8.jar",
@@ -150,6 +144,12 @@
       "size": 1026259
     },
     {
+      "path": "mods/copperoverthrow-1.1.0-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/copperoverthrow-1.1.0-neoforge-1.21.1.jar",
+      "sha1": "7b28bfd7f8526870821eeb56f744c0220484b34f",
+      "size": 4988575
+    },
+    {
       "path": "mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
       "sha1": "820f9d39efac80b25feb72639dc35e21c748fe71",
@@ -252,10 +252,10 @@
       "size": 121559
     },
     {
-      "path": "mods/fragmentum-5.4.0+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/fragmentum-5.4.0%2B1.21.1-neoforge.jar",
-      "sha1": "711f46b591cbee203e68cf023277dae9060725f8",
-      "size": 7815344
+      "path": "mods/fragmentum-5.5.0+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/fragmentum-5.5.0%2B1.21.1-neoforge.jar",
+      "sha1": "c3d3cca9723de591ddfba64a5b17f8ad960f86b5",
+      "size": 8063221
     },
     {
       "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
@@ -330,6 +330,12 @@
       "size": 7279276
     },
     {
+      "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/lambdynamiclights-4.8.11%2B1.21.1.jar",
+      "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
+      "size": 2023375
+    },
+    {
       "path": "mods/legendaryshrines-neo-1.21.1-1.0.3.jar",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/legendaryshrines-neo-1.21.1-1.0.3.jar",
       "sha1": "2f8d0ad3fa3e47bdeeca465691d775e9758c1741",
@@ -360,10 +366,10 @@
       "size": 979783
     },
     {
-      "path": "mods/loot_journal-neoforge-1.21.1-6.2.2.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/loot_journal-neoforge-1.21.1-6.2.2.jar",
-      "sha1": "9f6030dd1f081bc71f24e5c50ff83d58ce8e4cc4",
-      "size": 304549
+      "path": "mods/loot_journal-7.0.0-1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/loot_journal-7.0.0-1.21.1-neoforge.jar",
+      "sha1": "27896494f1dd805e35573992642b9ed1ce04d0f3",
+      "size": 578899
     },
     {
       "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
@@ -400,6 +406,12 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/MossyLib-2.0.0%2B1.21.1%2Bneoforge.jar",
       "sha1": "3e62bb5979518de7e5effff0f7dd5356e3d5065e",
       "size": 226215
+    },
+    {
+      "path": "mods/movingelevators-1.4.13-neoforge-mc1.21.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/movingelevators-1.4.13-neoforge-mc1.21.jar",
+      "sha1": "ef6dc2b9058dc687ac9217c2f7b9abe370973a23",
+      "size": 331649
     },
     {
       "path": "mods/MrDeadPools-ColoredItemFrames-1.21.1-1.0.0-1.21.1-1.0.0.jar",
@@ -528,16 +540,10 @@
       "size": 15747
     },
     {
-      "path": "mods/smoothloadingscreen-1.1.0+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/smoothloadingscreen-1.1.0%2B1.21.1-neoforge.jar",
-      "sha1": "eebbc37396a87d0c388eddb7e7b722389cf1a16b",
-      "size": 1919676
-    },
-    {
-      "path": "mods/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar",
-      "sha1": "02e9bc7ba28147cdf2d608ecf4f2c1eab34b4652",
-      "size": 299353
+      "path": "mods/smoothloadingscreen-1.1.1+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/smoothloadingscreen-1.1.1%2B1.21.1-neoforge.jar",
+      "sha1": "fdef66f38ca232f8f3b1bdffbb3869a573fb6651",
+      "size": 1925306
     },
     {
       "path": "mods/sodiumextras-neoforge-1.0.8-1.21.1.jar",
@@ -576,16 +582,28 @@
       "size": 3477966
     },
     {
+      "path": "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "sha1": "07452242e389975e8a88b97066f4bae6a4ebe574",
+      "size": 207514
+    },
+    {
+      "path": "mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+      "sha1": "ae2644cd4836e17b5ce8270d111b69e3c30c6035",
+      "size": 593501
+    },
+    {
       "path": "mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
       "sha1": "61932662ec2d95634a7685543a58b2cc99125e11",
       "size": 13944698
     },
     {
-      "path": "mods/teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar",
-      "sha1": "cbc995afdab022a7dd68b62d239d6ada1638502d",
-      "size": 2920510
+      "path": "mods/teleport_animation-1.21.1-neoforge-21.1.259-1.4.3.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/teleport_animation-1.21.1-neoforge-21.1.259-1.4.3.jar",
+      "sha1": "bb94767ddb9e04c410c46926ae781f436b2eb01d",
+      "size": 2920525
     },
     {
       "path": "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
@@ -594,10 +612,16 @@
       "size": 2814865
     },
     {
-      "path": "mods/touch_n_motion_neoforge_1.21.1_1.0.4.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/touch_n_motion_neoforge_1.21.1_1.0.4.jar",
-      "sha1": "b6fba9ca4d73d2e1eb4968fb48cb6eb0fcadca36",
-      "size": 989740
+      "path": "mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
+      "sha1": "888c6175492105f4df7be86ad5bc0fb65332064e",
+      "size": 1115913
+    },
+    {
+      "path": "mods/travelers_lantern-0.4.2-1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/travelers_lantern-0.4.2-1.21.1-neoforge.jar",
+      "sha1": "e7bc1543dff0e1005c8ffacf1abd6c8e2f24e8c5",
+      "size": 406482
     },
     {
       "path": "mods/visuality-forge-3.0.0.jar",
