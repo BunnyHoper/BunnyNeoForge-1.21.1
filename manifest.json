@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "77",
+  "version": "78",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -598,12 +598,6 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
       "sha1": "61932662ec2d95634a7685543a58b2cc99125e11",
       "size": 13944698
-    },
-    {
-      "path": "mods/teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar",
-      "sha1": "cbc995afdab022a7dd68b62d239d6ada1638502d",
-      "size": 2920510
     },
     {
       "path": "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
