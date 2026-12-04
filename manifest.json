@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "79",
+  "version": "80",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -692,14 +692,14 @@
     {
       "path": "resourcepacks/BunnyGlifos-pack.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/BunnyGlifos-pack.zip",
-      "sha1": "1bbe2ae7959f1efb18c94d74c24eae055d982259",
-      "size": 40717
+      "sha1": "ffb0dd30f27d6992477faafa6c0b708538d4a30a",
+      "size": 69523
     },
     {
       "path": "resourcepacks/Castellano - mods.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/Castellano%20-%20mods.zip",
-      "sha1": "5cf2e36dda10d68f270e42e5a5ad96c7d759a119",
-      "size": 225746
+      "sha1": "e04a1bd90d57ecd03babb94d4030db77d9c65996",
+      "size": 314538
     },
     {
       "path": "resourcepacks/Clean-Connected-Glass-1.20-26.x.zip",
