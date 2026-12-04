@@ -15,7 +15,7 @@ El instalador pregunta el nick, la RAM, los núcleos y los hilos de tu PC (los r
 
 | | 1 Súper Patata | 2 Patata | 3 Alto | 4 Épico |
 |---|---|---|---|---|
-| Mods | 82 de 114 | 102 | 108 | 114 |
+| Mods | 80 de 114 | 100 | 106 | 112 |
 | Paquetes de texturas | no | sí | sí | sí |
 | RAM para el juego | 6 GB | 7 GB | 8 GB | 8 GB |
 | Hilos de Sodium | hilos ÷ 4 (1–2) | hilos ÷ 3 (1–3) | hilos ÷ 3 (2–5) | hilos ÷ 2 (2–8) |
@@ -70,6 +70,8 @@ Solo los mods necesarios y los de rendimiento, sin paquetes de texturas; 6 chunk
   - `skinlayers3d-neoforge-1.11.4-mc1.21.1.jar`
   - `sounds-2.4.22+lts+1.21.1-neoforge.jar`
   - `studious-keybinds-neoforge-1.21.1-1.0.8-beta.1.jar`
+  - `teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar`
+  - `teleport_animation-1.21.1-neoforge-21.1.259-1.4.3.jar`
   - `touch_n_motion_neoforge_1.21.1_1.0.5.jar`
   - `visuality-forge-3.0.0.jar`
   - `waveycapes-neoforge-1.11.3-mc1.21.1.jar`
@@ -94,6 +96,8 @@ Los mods básicos con todos los paquetes de texturas; 6 chunks y gráficos rápi
   - `entity_texture_features-7.2.8-1.21-neoforge.jar`
   - `lambdynamiclights-4.8.11+1.21.1.jar`
   - `neoculus-mc1.21.1-1.8.7.jar`
+  - `teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar`
+  - `teleport_animation-1.21.1-neoforge-21.1.259-1.4.3.jar`
   - `touch_n_motion_neoforge_1.21.1_1.0.5.jar`
   - `visuality-forge-3.0.0.jar`
 
@@ -110,6 +114,8 @@ Todos los mods (menos los de modelos de entidades) y texturas, con los gráficos
   - `emf_compat_gliders_neoforge_1.21.1_2.0.1.jar`
   - `entity_model_features-3.3.15-1.21-neoforge.jar`
   - `entity_texture_features-7.2.8-1.21-neoforge.jar`
+  - `teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar`
+  - `teleport_animation-1.21.1-neoforge-21.1.259-1.4.3.jar`
   - `touch_n_motion_neoforge_1.21.1_1.0.5.jar`
 
 ## Carpeta `4` · Épico
@@ -118,5 +124,9 @@ Todo como el cliente del dueño: mods, texturas y todos sus ajustes de gráficos
 
 - `perfil.json`: claves de `options.txt` de la tabla, RAM fija de 8 GB (se pone en el perfil «La Madriguera» de SKlauncher y en el de NeoForge del launcher oficial) e hilos de construcción de chunks de Sodium.
 - `config/`: `sodium-options.json`, `lambdynlights.toml`, `subtle_effects/general.toml`, `subtle_effects/environment.toml`, `subtle_effects/blocks.toml`, `visuality/config.toml`, `skinlayers.json`.
+- Mods que **no** instala (estéticos u opcionales, solo de cliente):
+
+  - `teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar`
+  - `teleport_animation-1.21.1-neoforge-21.1.259-1.4.3.jar`
 
 Los mods de rendimiento (Sodium, Sodium Extra, Reese's Sodium Options, FerriteCore, ModernFix, ImmediatelyFast, Entity Culling, Dynamic FPS) van en los cuatro perfiles. Teclas para los amigos: correr = Ctrl izquierdo, agacharse = Shift izquierdo, sin «alternar» (el dueño las tiene en los botones del ratón).
