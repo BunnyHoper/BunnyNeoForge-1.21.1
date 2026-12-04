@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "80",
+  "version": "81",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -770,8 +770,8 @@
     {
       "path": "resourcepacks/LaMadriguera-Logo.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/LaMadriguera-Logo.zip",
-      "sha1": "9d603ac3e9a362bbbba774d2b1115f03e5ddce89",
-      "size": 35259
+      "sha1": "8e3d181a7e350a64f1ae7ad5530c97903802a0b0",
+      "size": 98119
     },
     {
       "path": "resourcepacks/Prime's HD Textures [FREE].zip",
