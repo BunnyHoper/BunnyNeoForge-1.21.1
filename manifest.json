@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "84",
+  "version": "85",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -690,18 +690,6 @@
       "size": 324087
     },
     {
-      "path": "resourcepacks/BunnyGlifos-pack.zip",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/BunnyGlifos-pack.zip",
-      "sha1": "94947d526b8e746f1f01a87e8b893d9106835e90",
-      "size": 61599
-    },
-    {
-      "path": "resourcepacks/Castellano - mods.zip",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/Castellano%20-%20mods.zip",
-      "sha1": "cca26d4b0c6b7e27e865adf3e5e070af9fcbdcc6",
-      "size": 306612
-    },
-    {
       "path": "resourcepacks/Clean-Connected-Glass-1.20-26.x.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/Clean-Connected-Glass-1.20-26.x.zip",
       "sha1": "46a4d75d22ded79aa33f04bf38cc27ef93dea8db",
@@ -768,10 +756,34 @@
       "size": 9735543
     },
     {
-      "path": "resourcepacks/LaMadriguera-Logo.zip",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/LaMadriguera-Logo.zip",
+      "path": "resourcepacks/La Madriguera - Castellano.zip",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Castellano.zip",
+      "sha1": "cca26d4b0c6b7e27e865adf3e5e070af9fcbdcc6",
+      "size": 306612
+    },
+    {
+      "path": "resourcepacks/La Madriguera - Glifos.zip",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Glifos.zip",
+      "sha1": "94947d526b8e746f1f01a87e8b893d9106835e90",
+      "size": 61599
+    },
+    {
+      "path": "resourcepacks/La Madriguera - Logo.zip",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Logo.zip",
       "sha1": "906e5abdac5b219ad604e0a4f1c4cd81243f7561",
       "size": 118977
+    },
+    {
+      "path": "resourcepacks/La Madriguera - Stoneborn Mochilas.zip",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Stoneborn%20Mochilas.zip",
+      "sha1": "8f6d4c1734aa703a122742802f81072c134e264f",
+      "size": 24060
+    },
+    {
+      "path": "resourcepacks/La Madriguera - Versalitas.zip",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Versalitas.zip",
+      "sha1": "e6e8407e3dd6024bbb087eea0b3d06fcea1afd4d",
+      "size": 22043
     },
     {
       "path": "resourcepacks/Prime's HD Textures [FREE].zip",
@@ -784,18 +796,6 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/Stoneborn-1.20.2-1.21.11-V3.3.1.zip",
       "sha1": "508b671e57d7c26dcef904abca10cebef063a7c5",
       "size": 5481214
-    },
-    {
-      "path": "resourcepacks/Stoneborn-Mochilas.zip",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/Stoneborn-Mochilas.zip",
-      "sha1": "8f6d4c1734aa703a122742802f81072c134e264f",
-      "size": 24060
-    },
-    {
-      "path": "resourcepacks/Versalitas.zip",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/Versalitas.zip",
-      "sha1": "e6e8407e3dd6024bbb087eea0b3d06fcea1afd4d",
-      "size": 22043
     },
     {
       "path": "resourcepacks/Visual Effects+.zip",

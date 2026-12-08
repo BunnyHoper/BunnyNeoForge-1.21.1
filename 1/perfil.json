@@ -40,8 +40,9 @@
   "sin-paquetes": true,
   "sin-shaders": true,
   "paquetes-siempre": [
-    "resourcepacks/BunnyGlifos-pack.zip",
-    "resourcepacks/Castellano - mods.zip"
+    "resourcepacks/La Madriguera - Glifos.zip",
+    "resourcepacks/La Madriguera - Castellano.zip",
+    "resourcepacks/La Madriguera - Versalitas.zip"
   ],
   "options": {
     "renderDistance": "6",
@@ -60,7 +61,7 @@
     "menuBackgroundBlurriness": "0",
     "bobView": "false",
     "guiScale": "3",
-    "resourcePacks": "[\"vanilla\",\"moonlight:merged_pack\",\"generated/fragmentum_layer\",\"mod_resources\",\"file/BunnyGlifos-pack.zip\",\"file/Castellano - mods.zip\"]",
+    "resourcePacks": "[\"vanilla\",\"moonlight:merged_pack\",\"generated/fragmentum_layer\",\"mod_resources\",\"file/La Madriguera - Glifos.zip\",\"file/La Madriguera - Castellano.zip\",\"file/La Madriguera - Versalitas.zip\"]",
     "incompatibleResourcePacks": "[]"
   },
   "ram": {
