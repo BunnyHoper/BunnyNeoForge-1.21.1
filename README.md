@@ -20,10 +20,10 @@ El instalador pregunta el nick, la RAM, los núcleos y los hilos de tu PC (los r
 | RAM para el juego | 6 GB | 6 GB |
 | Hilos de Sodium | hilos ÷ 3 (2–5) | hilos ÷ 2 (2–8) |
 | Chunks visibles | 8 | 8 |
-| Chunks simulados | 6 | 6 |
+| Chunks simulados | 6 | 8 |
 | Gráficos | detallados | detallados |
-| Partículas | reducidas | reducidas |
-| Nubes | no | no |
+| Partículas | reducidas | todas |
+| Nubes | no | rápidas |
 | Iluminación suave | sí | sí |
 | Mezcla de biomas | 1 | 1 |
 | Mipmaps | 3 | 3 |
@@ -37,7 +37,7 @@ El instalador pregunta el nick, la RAM, los núcleos y los hilos de tu PC (los r
 
 ## Carpeta `3` · Alto
 
-Todos los mods (menos los de modelos de entidades) y texturas, con los gráficos del cliente del dueño.
+Todos los mods (menos los de modelos de entidades) y texturas, con los gráficos del cliente del dueño (salvo simulación, partículas y nubes, que siguen como eran: 6 chunks, partículas reducidas, sin nubes).
 
 - `perfil.json`: claves de `options.txt` de la tabla, RAM fija de 6 GB (se pone en el perfil «La Madriguera» de SKlauncher y en el de NeoForge del launcher oficial) e hilos de construcción de chunks de Sodium.
 - `config/`: `sodium-options.json`, `lambdynlights.toml`, `subtle_effects/general.toml`, `subtle_effects/environment.toml`, `subtle_effects/blocks.toml`, `visuality/config.toml`, `skinlayers.json`.
