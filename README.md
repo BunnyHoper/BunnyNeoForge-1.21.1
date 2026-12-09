@@ -15,7 +15,7 @@ El instalador pregunta el nick, la RAM, los núcleos y los hilos de tu PC (los r
 
 | | 3 Alto | 4 Épico |
 |---|---|---|
-| Mods | 121 de 129 | 127 |
+| Mods | 122 de 130 | 128 |
 | Paquetes de texturas | sí | sí |
 | RAM para el juego | 6 GB | 6 GB |
 | Hilos de Sodium | hilos ÷ 3 (2–5) | hilos ÷ 2 (2–8) |

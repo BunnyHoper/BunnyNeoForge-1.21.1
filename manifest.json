@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "107",
+  "version": "108",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -558,6 +558,12 @@
       "size": 1451120
     },
     {
+      "path": "mods/quickskin-neoforge-1.21.1-5.0.3.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/quickskin-neoforge-1.21.1-5.0.3.jar",
+      "sha1": "652dbeb2ade5b711437999c0d68e208d9dbe9e72",
+      "size": 6207168
+    },
+    {
       "path": "mods/rechiseled-1.2.6-neoforge-mc1.21.jar",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/rechiseled-1.2.6-neoforge-mc1.21.jar",
       "sha1": "a7ca83d2f99520233bfa9ce769a157fe05201639",
@@ -842,8 +848,8 @@
     {
       "path": "resourcepacks/La Madriguera - Castellano.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Castellano.zip",
-      "sha1": "0095413c5fb812e50e97e637f78c3dea837180dd",
-      "size": 391509
+      "sha1": "3150989ad3fd22a9b8249d22a5002f9a0d47725f",
+      "size": 400383
     },
     {
       "path": "resourcepacks/La Madriguera - Glifos.zip",
