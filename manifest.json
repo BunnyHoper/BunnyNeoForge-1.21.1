@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "113",
+  "version": "114",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -868,6 +868,12 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Stoneborn%20Mochilas.zip",
       "sha1": "8f6d4c1734aa703a122742802f81072c134e264f",
       "size": 24060
+    },
+    {
+      "path": "resourcepacks/La Madriguera - Stoneborn REI.zip",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Stoneborn%20REI.zip",
+      "sha1": "329cb581b07ea0b74e7959b1229514982748afc0",
+      "size": 27702
     },
     {
       "path": "resourcepacks/La Madriguera - Versalitas.zip",
