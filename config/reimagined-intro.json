@@ -1,11 +1,11 @@
 {
-  "enableIntro": false,
+  "enableIntro": true,
   "introVolume": 0.4003959,
   "enableTitleScreenLoop": true,
   "showSkipPrompt": false,
   "showOptionsButton": false,
   "ignoreLegacyWarning": false,
-  "selectedPack": "a_minecraft_movie",
+  "selectedPack": "mojang_reimagined",
   "packRegistryUrl": "https://raw.githubusercontent.com/lehoangtrieu-dev/reimagined-intro/master/packs/registry.json",
   "videoResolution": "original",
   "videoFps": "original"
