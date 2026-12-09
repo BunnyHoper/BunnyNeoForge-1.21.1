@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "96",
+  "version": "97",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -22,6 +22,12 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/architectury-13.0.12-neoforge.jar",
       "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
       "size": 584731
+    },
+    {
+      "path": "mods/autoconexion-neoforge-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/autoconexion-neoforge-1.0.0.jar",
+      "sha1": "3a62ec303c10bdd58eccc1948d6b9ecbb5550cd5",
+      "size": 2728
     },
     {
       "path": "mods/backpacked-neoforge-1.21.1-3.0.5.jar",
