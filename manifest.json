@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "106",
+  "version": "107",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -842,8 +842,8 @@
     {
       "path": "resourcepacks/La Madriguera - Castellano.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Castellano.zip",
-      "sha1": "f4035f43450cf983e4608f7f01282c8fb016c8a7",
-      "size": 371891
+      "sha1": "0095413c5fb812e50e97e637f78c3dea837180dd",
+      "size": 391509
     },
     {
       "path": "resourcepacks/La Madriguera - Glifos.zip",
