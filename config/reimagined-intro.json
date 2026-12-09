@@ -1,0 +1,12 @@
+{
+  "enableIntro": false,
+  "introVolume": 0.4003959,
+  "enableTitleScreenLoop": true,
+  "showSkipPrompt": false,
+  "showOptionsButton": false,
+  "ignoreLegacyWarning": false,
+  "selectedPack": "a_minecraft_movie",
+  "packRegistryUrl": "https://raw.githubusercontent.com/lehoangtrieu-dev/reimagined-intro/master/packs/registry.json",
+  "videoResolution": "original",
+  "videoFps": "original"
+}
