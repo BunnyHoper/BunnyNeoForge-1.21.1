@@ -46,8 +46,8 @@ Todos los mods (menos los de modelos de entidades) y texturas, con los gráficos
   - `emf_compat_better_combat_neoforge_1.21.1_2.1.2.jar`
   - `emf_compat_core_neoforge_1.21.1_2.4.0.jar`
   - `emf_compat_gliders_neoforge_1.21.1_2.0.1.jar`
-  - `entity_model_features-3.3.15-1.21-neoforge.jar`
-  - `entity_texture_features-7.2.8-1.21-neoforge.jar`
+  - `entity_model_features-3.3.16-1.21-neoforge.jar`
+  - `entity_texture_features-7.2.9-1.21-neoforge.jar`
   - `teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar`
   - `teleport_animation-1.21.1-neoforge-21.1.259-1.4.3.jar`
   - `touch_n_motion_neoforge_1.21.1_1.0.5.jar`

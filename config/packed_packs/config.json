@@ -3,12 +3,14 @@
   "showActionBar": true,
   "hideIncompatible": false,
   "sort": "A_Z",
+  "maxWidth": 0,
   "resourcepacks": {
     "applyOnClose": true,
     "replaceOriginal": true,
     "hideIncompatibleWarnings": true,
     "additionalFolders": [],
     "foldersModuleByDefault": false,
+    "swapFolderActions": "NO",
     "rememberLastViewedProfile": false,
     "profileOrder": []
   },
@@ -17,6 +19,7 @@
     "hideIncompatibleWarnings": false,
     "additionalFolders": [],
     "foldersModuleByDefault": false,
+    "swapFolderActions": "NO",
     "rememberLastViewedProfile": false,
     "profileOrder": []
   }

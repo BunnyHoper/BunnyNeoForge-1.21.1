@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "117",
+  "version": "118",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -36,16 +36,16 @@
       "size": 1282359
     },
     {
-      "path": "mods/balm-neoforge-1.21.1-21.0.67.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/balm-neoforge-1.21.1-21.0.67.jar",
-      "sha1": "68c95ca8a6a87d26199d43ff6978bc94949329e3",
-      "size": 786010
+      "path": "mods/balm-neoforge-1.21.1-21.0.68.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/balm-neoforge-1.21.1-21.0.68.jar",
+      "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+      "size": 786009
     },
     {
-      "path": "mods/bclib-21.0.31.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/bclib-21.0.31.jar",
-      "sha1": "43ad37f773bb20f94a83bccbd7fd47935401ddc6",
-      "size": 2170497
+      "path": "mods/bclib-21.0.32.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/bclib-21.0.32.jar",
+      "sha1": "8c7c9c7489ae915152ab21c0cee609b5e5cc4fb4",
+      "size": 2176447
     },
     {
       "path": "mods/better-compatability-checker-neoforge-21.1.8.jar",
@@ -66,10 +66,10 @@
       "size": 1045389
     },
     {
-      "path": "mods/BetterEnd-21.0.40.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/BetterEnd-21.0.40.jar",
-      "sha1": "387e9222182469a6fb6b4fc7479e75ad9be3c7b1",
-      "size": 97812057
+      "path": "mods/BetterEnd-21.0.42.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/BetterEnd-21.0.42.jar",
+      "sha1": "c20b9a3a26dcd1023a286597e370be9e02238d0c",
+      "size": 97877833
     },
     {
       "path": "mods/BetterEndCities-BetterEnd-1.21.jar",
@@ -150,16 +150,16 @@
       "size": 422658
     },
     {
-      "path": "mods/ContinuityNeoForge-3.0.12+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/ContinuityNeoForge-3.0.12%2B1.21.1.jar",
-      "sha1": "ff259fb9872de53f5965ea37cb0323bb7dc2dffe",
-      "size": 1026259
+      "path": "mods/ContinuityNeoForge-3.0.13+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/ContinuityNeoForge-3.0.13%2B1.21.1.jar",
+      "sha1": "bfd80e81efe1b0acb81a386ccbf1725e4dd78353",
+      "size": 1026559
     },
     {
-      "path": "mods/copperoverthrow-1.1.0-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/copperoverthrow-1.1.0-neoforge-1.21.1.jar",
-      "sha1": "7b28bfd7f8526870821eeb56f744c0220484b34f",
-      "size": 4988575
+      "path": "mods/copperoverthrow-1.1.1-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/copperoverthrow-1.1.1-neoforge-1.21.1.jar",
+      "sha1": "cb13800b56a34740ede186de33f3012f86a57484",
+      "size": 4989633
     },
     {
       "path": "mods/corpse-neoforge-1.21.1-1.1.22.jar",
@@ -168,10 +168,10 @@
       "size": 256780
     },
     {
-      "path": "mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
-      "sha1": "820f9d39efac80b25feb72639dc35e21c748fe71",
-      "size": 1240248
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "sha1": "52d236cd4c7756544578e1a1e439f088a0d3837c",
+      "size": 1240330
     },
     {
       "path": "mods/cupboard-1.21.1-4.2.jar",
@@ -234,22 +234,22 @@
       "size": 1330403
     },
     {
-      "path": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/entity_model_features-3.3.15-1.21-neoforge.jar",
-      "sha1": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a",
-      "size": 667184
+      "path": "mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+      "sha1": "9dc39cdc82d9aafc873674f066031eaa0da6da48",
+      "size": 675554
     },
     {
-      "path": "mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
-      "sha1": "f783bb7fee47232bf71c1e47537b3918cb8ee65d",
-      "size": 818036
+      "path": "mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
+      "sha1": "1a9aa04a0ea6ecb5df373da5e1ae4b9577b70f67",
+      "size": 819867
     },
     {
-      "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-      "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
-      "size": 1524256
+      "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+      "size": 1526850
     },
     {
       "path": "mods/F1CinematicModes-NeoForge-1.21.1-1.1.6.jar",
@@ -282,10 +282,10 @@
       "size": 121559
     },
     {
-      "path": "mods/fragmentum-5.5.0+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/fragmentum-5.5.0%2B1.21.1-neoforge.jar",
-      "sha1": "c3d3cca9723de591ddfba64a5b17f8ad960f86b5",
-      "size": 8063221
+      "path": "mods/fragmentum-5.6.0+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/fragmentum-5.6.0%2B1.21.1-neoforge.jar",
+      "sha1": "f45259ce47f103f353420f20d78b863e49cd0ffb",
+      "size": 8066262
     },
     {
       "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
@@ -306,10 +306,10 @@
       "size": 2392720
     },
     {
-      "path": "mods/geckolib-neoforge-1.21.1-4.9.5.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/geckolib-neoforge-1.21.1-4.9.5.jar",
-      "sha1": "2fb214ad87ef129d260232f6786716b85e438d58",
-      "size": 638963
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "size": 639024
     },
     {
       "path": "mods/gliders-1.21.1-neoforge-1.1.8.jar",
@@ -324,10 +324,10 @@
       "size": 6574
     },
     {
-      "path": "mods/Iceberg-1.21.1-neoforge-1.3.2.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/Iceberg-1.21.1-neoforge-1.3.2.jar",
-      "sha1": "f6014d198be9503573cd9cb41cc789d282768ad8",
-      "size": 213853
+      "path": "mods/Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "sha1": "684ec83e3b13191d0b759d62135ade3e4deea99b",
+      "size": 212936
     },
     {
       "path": "mods/icys-better-horses-2.1.8-neo-1.21.1.jar",
@@ -378,16 +378,16 @@
       "size": 188553
     },
     {
-      "path": "mods/kotlinforforge-5.12.0-all.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/kotlinforforge-5.12.0-all.jar",
-      "sha1": "a2032c921e93a0ccb0db5d742167e3139c2de01b",
-      "size": 7279276
+      "path": "mods/kotlinforforge-5.13.0-all.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/kotlinforforge-5.13.0-all.jar",
+      "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+      "size": 7364729
     },
     {
-      "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/lambdynamiclights-4.8.11%2B1.21.1.jar",
-      "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
-      "size": 2023375
+      "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+      "size": 2023379
     },
     {
       "path": "mods/legendaryshrines-neo-1.21.1-1.0.3.jar",
@@ -408,10 +408,10 @@
       "size": 37834
     },
     {
-      "path": "mods/libliblib-universal-1.1.2.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/libliblib-universal-1.1.2.jar",
-      "sha1": "bb0587cd077230a3082d5e6f4d8530e340d2b4db",
-      "size": 37675
+      "path": "mods/libliblib-universal-1.1.3.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/libliblib-universal-1.1.3.jar",
+      "sha1": "7bb7d0bb840b85accc3c0c875913e4c2ff608e3e",
+      "size": 37834
     },
     {
       "path": "mods/lithostitched-1.8.0-neoforge-21.1.jar",
@@ -420,10 +420,10 @@
       "size": 979783
     },
     {
-      "path": "mods/loot_journal-7.0.0-1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/loot_journal-7.0.0-1.21.1-neoforge.jar",
-      "sha1": "27896494f1dd805e35573992642b9ed1ce04d0f3",
-      "size": 578899
+      "path": "mods/loot_journal-7.1.0+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/loot_journal-7.1.0%2B1.21.1-neoforge.jar",
+      "sha1": "9ee50167f4b99054a14f56ec15a44064e98ab2a2",
+      "size": 589452
     },
     {
       "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
@@ -456,10 +456,10 @@
       "size": 2234287
     },
     {
-      "path": "mods/moonlight-1.21.1-3.9.0-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/moonlight-1.21.1-3.9.0-neoforge.jar",
-      "sha1": "d86b57774887b2c3b77b3872bbcca0c9575b7fe6",
-      "size": 2351221
+      "path": "mods/moonlight-1.21.1-3.9.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/moonlight-1.21.1-3.9.3-neoforge.jar",
+      "sha1": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244",
+      "size": 2394264
     },
     {
       "path": "mods/MossyLib-2.0.0+1.21.1+neoforge.jar",
@@ -468,10 +468,10 @@
       "size": 226215
     },
     {
-      "path": "mods/movingelevators-1.4.13-neoforge-mc1.21.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/movingelevators-1.4.13-neoforge-mc1.21.jar",
-      "sha1": "ef6dc2b9058dc687ac9217c2f7b9abe370973a23",
-      "size": 331649
+      "path": "mods/movingelevators-1.4.14-neoforge-mc1.21.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/movingelevators-1.4.14-neoforge-mc1.21.jar",
+      "sha1": "d8a8b4d6c72e02cd24d9a7d52f7dd58444f066c5",
+      "size": 338609
     },
     {
       "path": "mods/MrDeadPools-ColoredItemFrames-1.21.1-1.0.0-1.21.1-1.0.0.jar",
@@ -528,10 +528,10 @@
       "size": 10778
     },
     {
-      "path": "mods/packed_packs-neoforge-2.4.0+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/packed_packs-neoforge-2.4.0%2B1.21.1.jar",
-      "sha1": "bedaeb4075fe9283701cfb5e43dadc55e46ad4cd",
-      "size": 993283
+      "path": "mods/packed_packs-neoforge-2.5.0+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/packed_packs-neoforge-2.5.0%2B1.21.1.jar",
+      "sha1": "f27eda12839fd901099c0cef6bff0b3370c4272d",
+      "size": 1000568
     },
     {
       "path": "mods/pandalib-neoforge-1.21.1-0.6.2.jar",
@@ -600,10 +600,10 @@
       "size": 484332
     },
     {
-      "path": "mods/Resourcify (1.21.1-neoforge)-1.8.7.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/Resourcify%20%281.21.1-neoforge%29-1.8.7.jar",
-      "sha1": "b21851bb62eeb69e961b5cd8e7006d1ab85f0d2b",
-      "size": 2946897
+      "path": "mods/Resourcify (1.21.1-neoforge)-1.8.8.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/Resourcify%20%281.21.1-neoforge%29-1.8.8.jar",
+      "sha1": "a86517c9eb64d2d55208581372f512e628d72e47",
+      "size": 2978311
     },
     {
       "path": "mods/rightclickharvest-neoforge-4.7.2-1.21.1.jar",
@@ -630,10 +630,10 @@
       "size": 5512986
     },
     {
-      "path": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
-      "sha1": "d4864fac231ff3d360e08a82f06553c3f76de8a6",
-      "size": 1905514
+      "path": "mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "sha1": "622a10b253360e032aacfc8fef2cab161547b737",
+      "size": 1905793
     },
     {
       "path": "mods/smoothchunk-1.21-4.4.jar",
@@ -648,10 +648,10 @@
       "size": 276988
     },
     {
-      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
-      "sha1": "f1903e867a71cbdc3078caf957372b9959482cfb",
-      "size": 204230
+      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "sha1": "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
+      "size": 207659
     },
     {
       "path": "mods/sounds-2.4.22+lts+1.21.1-neoforge.jar",
@@ -684,10 +684,10 @@
       "size": 207514
     },
     {
-      "path": "mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
-      "sha1": "ae2644cd4836e17b5ce8270d111b69e3c30c6035",
-      "size": 593501
+      "path": "mods/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+      "sha1": "4fac9472cbc61d8999591198030b747127934ef5",
+      "size": 593897
     },
     {
       "path": "mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
@@ -732,10 +732,10 @@
       "size": 1773645
     },
     {
-      "path": "mods/waystones-neoforge-1.21.1-21.1.47.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/waystones-neoforge-1.21.1-21.1.47.jar",
-      "sha1": "51c3390c2555416979905f9d1b05ebc1a4de29c8",
-      "size": 1254420
+      "path": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/waystones-neoforge-1.21.1-21.1.48.jar",
+      "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
+      "size": 1254655
     },
     {
       "path": "mods/worldedit-mod-7.3.8.jar",
@@ -744,10 +744,10 @@
       "size": 6222854
     },
     {
-      "path": "mods/worldweaver-21.0.34.jar",
-      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/worldweaver-21.0.34.jar",
-      "sha1": "ce8eb2cb5dc28fb2b875b30bb23e499a02761ab9",
-      "size": 2230752
+      "path": "mods/worldweaver-21.0.35.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/worldweaver-21.0.35.jar",
+      "sha1": "ac944ae344588236924bc20d5c11aee48aee6b26",
+      "size": 2234063
     },
     {
       "path": "mods/wunderlib-21.0.11.jar",
@@ -836,8 +836,8 @@
     {
       "path": "resourcepacks/Fresh Textures v2.0.1.1.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/Fresh%20Textures%20v2.0.1.1.zip",
-      "sha1": "ad010e626d4093eaf988370a1619b479543bc94d",
-      "size": 8183891
+      "sha1": "90901e1056950637863432b4b58c60d51f639ec4",
+      "size": 7683919
     },
     {
       "path": "resourcepacks/Glass.zip",
@@ -860,8 +860,8 @@
     {
       "path": "resourcepacks/La Madriguera - Castellano.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Castellano.zip",
-      "sha1": "da859d634bdf05442fddb76a6afbf69bf03b9c13",
-      "size": 431272
+      "sha1": "6cd066ded3e02c0bba51f40265508094987f8c62",
+      "size": 431925
     },
     {
       "path": "resourcepacks/La Madriguera - Glifos.zip",

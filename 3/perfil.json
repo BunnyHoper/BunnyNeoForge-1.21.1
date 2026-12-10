@@ -5,8 +5,8 @@
     "mods/emf_compat_better_combat_neoforge_1.21.1_2.1.2.jar",
     "mods/emf_compat_core_neoforge_1.21.1_2.4.0.jar",
     "mods/emf_compat_gliders_neoforge_1.21.1_2.0.1.jar",
-    "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
-    "mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
+    "mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+    "mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
     "mods/teleport_animation-1.21.1-neoforge-21.1.235-1.4.2.jar",
     "mods/teleport_animation-1.21.1-neoforge-21.1.259-1.4.3.jar",
     "mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar"
@@ -60,7 +60,7 @@
     {
       "path": "config/sodium-options.json",
       "url": "config/sodium-options.json",
-      "sha1": "e1bd6fd5deaf9ee4b4030adc963983c77cdc3bf4",
+      "sha1": "860550c00902089fd06675126dc07419daf6f33c",
       "size": 757
     },
     {
