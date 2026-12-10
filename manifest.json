@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "116",
+  "version": "117",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -908,8 +908,8 @@
     {
       "path": "resourcepacks/Visual Effects+.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/Visual%20Effects%2B.zip",
-      "sha1": "81b848f95dac0edac49f0df8c291f682398fd7c4",
-      "size": 22835578
+      "sha1": "55d114a5d70f1c7964dde1d05fcc199779a260cb",
+      "size": 22793382
     },
     {
       "path": "resourcepacks/waystones_1.21.1.zip",
