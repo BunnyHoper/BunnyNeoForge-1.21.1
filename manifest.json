@@ -1,6 +1,6 @@
 {
   "pack": "La Madriguera",
-  "version": "115",
+  "version": "116",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "server": "mc.bunnyhop.space",
@@ -330,6 +330,12 @@
       "size": 213853
     },
     {
+      "path": "mods/icys-better-horses-2.1.8-neo-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/icys-better-horses-2.1.8-neo-1.21.1.jar",
+      "sha1": "5f99273b490a8e7f1626780819d72fcff5fef60e",
+      "size": 4090700
+    },
+    {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
       "sha1": "f991166f7c82b493481c876e3c83c9fac4159671",
@@ -430,6 +436,12 @@
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
       "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
       "size": 643128
+    },
+    {
+      "path": "mods/modonomicon-1.21.1-neoforge-1.123.3.jar",
+      "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/mods/modonomicon-1.21.1-neoforge-1.123.3.jar",
+      "sha1": "20b6a603f7cb23f81189bee63786220191851a99",
+      "size": 2434122
     },
     {
       "path": "mods/MoogsStructureLib-neoforge-1.21.1-3.4.2.jar",
@@ -848,14 +860,14 @@
     {
       "path": "resourcepacks/La Madriguera - Castellano.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Castellano.zip",
-      "sha1": "31407a4998bdfcf19e60c45065c585198951a8f9",
-      "size": 400671
+      "sha1": "da859d634bdf05442fddb76a6afbf69bf03b9c13",
+      "size": 431272
     },
     {
       "path": "resourcepacks/La Madriguera - Glifos.zip",
       "url": "https://raw.githubusercontent.com/BunnyHoper/BunnyNeoForge-1.21.1/main/resourcepacks/La%20Madriguera%20-%20Glifos.zip",
-      "sha1": "94947d526b8e746f1f01a87e8b893d9106835e90",
-      "size": 61599
+      "sha1": "1a555ade00fb3a8cbd58bdf5afacaa592df60260",
+      "size": 61640
     },
     {
       "path": "resourcepacks/La Madriguera - Logo.zip",
